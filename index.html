@@ -199,10 +199,7 @@
     <section class="contact" id="contact">
       <div><h2>Let's connect.</h2><p>Interested in business, software and digital projects? Explore my existing portfolio and get to know my work.</p></div>
       <div class="contact-links">
-        <a class="btn btn-primary" href="https://webwaki.ir" target="_blank" rel="noopener noreferrer">Webwaki <span aria-hidden="true">↗</span></a>
-        <a class="btn btn-outline" id="githubLink" hidden target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="btn btn-outline" id="linkedinLink" hidden target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a class="btn btn-outline" id="emailLink" hidden>Email ↗</a>
+        <a class="btn btn-primary" href="mailto:ahkhoshsorour@gmail.com">ahkhoshsorour@gmail.com</a>
       </div>
     </section>
   </main>
@@ -213,11 +210,6 @@
     <p id="dialogText"></p><a id="dialogLink" hidden target="_blank" rel="noopener noreferrer">Open repository ↗</a>
   </dialog>
   <script>
-    const profile = {
-      github: "https://github.com/ahks2",
-      linkedin: "",
-      email: ""
-    };
     const projects = {
       tipsy:{title:"Tipsy",text:"A Swift practice application that calculates a tip and splits a restaurant bill. The project explores UIKit interface elements, user input, calculation logic and navigation between screens.",repo:""},
       clima:{title:"Clima",text:"A weather application learning project that explores retrieving API data with URLSession, decoding JSON and updating the user interface. The exercise also builds familiarity with delegates and asynchronous requests.",repo:""},
@@ -280,10 +272,6 @@
     document.querySelector("#closeDialog").addEventListener("click",()=>dialog.close());
     dialog.addEventListener("click",e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)dialog.close();}});
 
-    // Configure the contact links without exposing private fields by default.
-    [["githubLink",profile.github],["linkedinLink",profile.linkedin],["emailLink",profile.email ? "mailto:"+profile.email : ""]].forEach(([id,url])=>{
-      if(url){const link=document.getElementById(id);link.href=url;link.hidden=false;}
-    });
     document.querySelector("#year").textContent=new Date().getFullYear();
   </script>
 </body>

@@ -112,7 +112,7 @@ h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,4.2vw,49px);
 .contact{display:flex;justify-content:space-between;align-items:center;gap:30px;background:var(--hero);color:var(--hero-text);padding:40px;border-radius:14px;margin-bottom:54px}
 .contact h2{font-size:clamp(30px,4vw,47px)}
 .contact p{color:var(--hero-muted);margin-top:12px;max-width:540px}
-.contact-links{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.contact-links{display:flex;min-width:0;overflow-wrap:anywhere}
 .footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}
 .footer .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center}
 .text-link{font-weight:600;color:var(--accent)}
