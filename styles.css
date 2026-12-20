@@ -58,13 +58,11 @@ h1 span{display:block}
 .language-stats,.business-stats{display:grid;gap:1px}
 .language-stats{grid-template-columns:repeat(5,minmax(0,1fr))}
 .business-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1px}
-.key-stat{padding:18px clamp(12px,1.8vw,22px);min-width:0;background:var(--bg)}
-.language-stats .key-stat{display:grid;grid-template-columns:1fr auto;align-items:center}
-.language-stats span{grid-column:1/-1}
-.language-icon{width:34px;height:34px;padding:6px;border-radius:9px;color:var(--accent);background:var(--pale);fill:currentColor}
-.language-icon text{font:bold 17px Arial,sans-serif;text-anchor:middle}
+.key-stat{padding:18px clamp(12px,1.8vw,22px);min-width:0;background:var(--bg);display:grid;grid-template-columns:1fr auto;align-items:center}
+.stat-icon{width:34px;height:34px;padding:6px;border-radius:9px;color:var(--accent);background:var(--pale);fill:currentColor}
+.stat-icon text{font:bold 17px Arial,sans-serif;text-anchor:middle}
 .key-stat strong{font-size:26px;letter-spacing:-.055em;font-weight:650}
-.key-stat span{display:block;color:var(--muted);font-size:13px}
+.key-stat span{grid-column:1/-1;display:block;color:var(--muted);font-size:13px}
 section{margin-top:76px}
 .section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px}
 h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,4.2vw,49px);font-weight:400;letter-spacing:-.045em;line-height:1.1}
@@ -144,7 +142,7 @@ dialog::backdrop{background:#041c299e;backdrop-filter:blur(3px)}
   .portrait{min-height:100px;height:100px}.current{border:0;padding:0}.current strong{font-size:17px}.current p{font-size:12px}
   h1{font-size:clamp(41px,10.6vw,65px)}.hero-intro{font-size:15px}
   .key-stat{padding:13px 10px;overflow-wrap:anywhere}
-  .language-icon{width:27px;height:27px;padding:4px;border-radius:7px}
+  .stat-icon{width:27px;height:27px;padding:4px;border-radius:7px}
   .key-stat strong{font-size:21px}.key-stat span{font-size:12px}
   section{margin-top:54px}.section-heading{display:block}.section-heading p{margin-top:8px}
   .about-grid,.project-grid,.skills-grid{grid-template-columns:1fr;gap:12px}.about-copy{font-size:16px}.about-copy p:nth-child(2){font-size:15px}
