@@ -137,12 +137,12 @@
       <div class="section-heading"><h2>GitHub projects</h2></div>
       <div class="filters" role="group" aria-label="Filter projects by language">
         <button class="filter" type="button" aria-controls="projects-python" aria-pressed="false">Python</button>
-        <button class="filter" type="button" aria-controls="projects-swift" aria-pressed="false">Swift</button>
+        <button class="filter active" type="button" aria-controls="projects-swift" aria-pressed="true">Swift</button>
         <button class="filter" type="button" aria-controls="projects-ts" aria-pressed="false">TypeScript</button>
-        <button class="filter active" type="button" aria-controls="projects-js" aria-pressed="true">JavaScript</button>
+        <button class="filter" type="button" aria-controls="projects-js" aria-pressed="false">JavaScript</button>
         <button class="filter" type="button" aria-controls="projects-web" aria-pressed="false">HTML/CSS</button>
       </div>
-      <div class="project-group" id="projects-js" role="group" aria-label="JavaScript projects">
+      <div class="project-group" id="projects-js" role="group" aria-label="JavaScript projects" hidden>
         <div class="project-grid">
           <article class="project">
             <div class="project-cover js-cover"><span class="project-type">React app</span><span class="glyph" aria-hidden="true">JS</span></div>
@@ -502,7 +502,7 @@
           </article>
         </div>
       </div>
-      <div class="project-group" id="projects-swift" role="group" aria-label="Swift projects" hidden>
+      <div class="project-group" id="projects-swift" role="group" aria-label="Swift projects">
         <div class="project-grid">
           <article class="project">
             <div class="project-cover swift-cover"><span class="project-type">SwiftUI news reader</span><span class="glyph" aria-hidden="true">Swift</span></div>
