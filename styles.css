@@ -54,7 +54,7 @@ h1 span{display:block}
 .current{border-top:1px solid #ffffff28;padding-top:20px}
 .current p{color:var(--hero-muted);font-size:13px;margin:6px 0}
 .university{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
-.hsrm-logo{flex:none;padding:3px;background:#fff;border-radius:5px}
+.hsrm-logo{flex:none;padding:3px;background:transparent}
 .current strong{font-size:21px;font-weight:600;letter-spacing:-.03em}
 .key-strip{margin-top:22px;border-block:1px solid var(--line);background:var(--line)}
 .language-stats,.business-stats{display:grid;gap:1px}
